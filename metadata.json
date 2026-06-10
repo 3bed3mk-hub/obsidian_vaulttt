@@ -1,0 +1,6 @@
+{
+  "name": "Obsidian Vault",
+  "description": "A premium modern offline encryption utility with an Obsidian Glass aesthetic, focusing on lightweight and secure text encryption.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
